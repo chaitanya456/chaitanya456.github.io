@@ -529,3 +529,13 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    border: 3px solid #3b82f6;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 8px 24px rgba(59, 130, 246, 0.25);
+}
