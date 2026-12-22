@@ -4,505 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Chaithanya Krishna | Software Engineer • Fullstack • DevOps • AI</title>
-    <!-- Google Fonts + Font Awesome 6 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- External style.css (preserved and enhanced) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <style>
-        /* Additional modern styles that complement style.css */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', Arial, sans-serif;
-            background: #0f172a;
-            color: #e2e8f0;
-            line-height: 1.5;
-            scroll-behavior: smooth;
-        }
-
-        /* Override header styles from style.css while keeping structure */
-        header {
-            text-align: center;
-            padding: 5rem 2rem 4rem;
-            background: linear-gradient(135deg, #0a0c10 0%, #0f172a 100%);
-            position: relative;
-            overflow: hidden;
-        }
-
-        header::before {
-            content: '';
-            position: absolute;
-            top: -30%;
-            right: -10%;
-            width: 500px;
-            height: 500px;
-            background: radial-gradient(circle, rgba(59,130,246,0.2) 0%, rgba(59,130,246,0) 70%);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        header::after {
-            content: '';
-            position: absolute;
-            bottom: -20%;
-            left: -5%;
-            width: 400px;
-            height: 400px;
-            background: radial-gradient(circle, rgba(139,92,246,0.15) 0%, rgba(139,92,246,0) 70%);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 3.2rem;
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            background: linear-gradient(to right, #ffffff, #94a3f8);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            margin-bottom: 0.75rem;
-        }
-
-        header p {
-            font-size: 1.2rem;
-            color: #cbd5e1;
-            margin-bottom: 1rem;
-        }
-
-        .role-badges {
-            display: flex;
-            justify-content: center;
-            gap: 0.8rem;
-            flex-wrap: wrap;
-            margin: 1rem 0 1.5rem;
-        }
-
-        .role-badge {
-            background: rgba(59,130,246,0.2);
-            backdrop-filter: blur(4px);
-            padding: 0.3rem 1rem;
-            border-radius: 40px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            border: 1px solid rgba(59,130,246,0.4);
-        }
-
-        .btn-group {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            margin-top: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            padding: 0.7rem 1.6rem;
-            border-radius: 40px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.25s ease;
-            font-size: 0.95rem;
-        }
-
-        .btn-primary {
-            background: #3b82f6;
-            color: white;
-            border: 1px solid #3b82f6;
-        }
-
-        .btn-primary:hover {
-            background: #2563eb;
-            transform: translateY(-2px);
-            box-shadow: 0 10px 20px -8px rgba(59,130,246,0.4);
-        }
-
-        .btn-outline {
-            border: 1px solid rgba(255,255,255,0.3);
-            background: transparent;
-            color: white;
-        }
-
-        .btn-outline:hover {
-            background: rgba(255,255,255,0.1);
-            border-color: white;
-            transform: translateY(-2px);
-        }
-
-        /* Navigation tabs */
-        .nav-pages {
-            background: #1e293b;
-            border-bottom: 1px solid #334155;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            backdrop-filter: blur(10px);
-            background: rgba(30,41,59,0.95);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .page-tabs {
-            display: flex;
-            gap: 1.8rem;
-            justify-content: center;
-            flex-wrap: wrap;
-            padding: 0.9rem 0;
-        }
-
-        .tab-btn {
-            background: none;
-            border: none;
-            font-size: 1rem;
-            font-weight: 600;
-            padding: 0.4rem 0;
-            cursor: pointer;
-            color: #94a3b8;
-            transition: all 0.2s;
-            font-family: 'Inter', sans-serif;
-            position: relative;
-        }
-
-        .tab-btn i {
-            margin-right: 8px;
-            font-size: 0.9rem;
-        }
-
-        .tab-btn:hover {
-            color: #60a5fa;
-        }
-
-        .tab-btn.active {
-            color: #3b82f6;
-        }
-
-        .tab-btn.active::after {
-            content: '';
-            position: absolute;
-            bottom: -6px;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: #3b82f6;
-            border-radius: 2px;
-        }
-
-        /* Page content */
-        .page {
-            display: none;
-            animation: fadeIn 0.35s ease-out;
-        }
-
-        .page.active-page {
-            display: block;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(8px);}
-            to { opacity: 1; transform: translateY(0);}
-        }
-
-        /* Section styling (override style.css section) */
-        section {
-            padding: 3rem 0;
-            max-width: 1200px;
-            margin: auto;
-        }
-
-        .section-title {
-            font-size: 2rem;
-            font-weight: 700;
-            margin-bottom: 2rem;
-            letter-spacing: -0.01em;
-            background: linear-gradient(135deg, #ffffff, #94a3f8);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            display: inline-block;
-        }
-
-        /* Projects grid */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 1.8rem;
-            margin-top: 1rem;
-        }
-
-        .project-card {
-            background: #1e293b;
-            border-radius: 1rem;
-            padding: 1.6rem;
-            transition: all 0.25s ease;
-            border: 1px solid #334155;
-        }
-
-        .project-card:hover {
-            transform: translateY(-5px);
-            border-color: #3b82f6;
-            box-shadow: 0 20px 25px -12px rgba(0,0,0,0.3);
-        }
-
-        .project-icon {
-            font-size: 2rem;
-            color: #3b82f6;
-            margin-bottom: 1rem;
-        }
-
-        .project-card h3 {
-            font-size: 1.4rem;
-            font-weight: 700;
-            margin-bottom: 0.6rem;
-            color: #f1f5f9;
-        }
-
-        .project-card p {
-            color: #cbd5e1;
-            line-height: 1.5;
-        }
-
-        .tech-tag {
-            display: inline-block;
-            background: #0f172a;
-            color: #60a5fa;
-            font-size: 0.7rem;
-            font-weight: 600;
-            padding: 0.2rem 0.8rem;
-            border-radius: 30px;
-            margin-top: 0.8rem;
-            margin-right: 0.5rem;
-            border: 1px solid #334155;
-        }
-
-        /* Skills pills */
-        .skills-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-            margin: 1.5rem 0 0.5rem;
-        }
-
-        .skill-pill {
-            background: #1e293b;
-            border: 1px solid #334155;
-            padding: 0.5rem 1.3rem;
-            border-radius: 50px;
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: all 0.2s;
-            color: #e2e8f0;
-        }
-
-        .skill-pill i {
-            margin-right: 8px;
-            color: #3b82f6;
-        }
-
-        .skill-pill:hover {
-            border-color: #3b82f6;
-            background: #2d3a5e;
-            transform: scale(1.02);
-        }
-
-        /* About text */
-        .about-text {
-            font-size: 1.1rem;
-            max-width: 900px;
-            background: #1e293b;
-            padding: 2rem;
-            border-radius: 1rem;
-            border: 1px solid #334155;
-        }
-
-        /* Contact links */
-        .contact-links {
-            display: flex;
-            gap: 2rem;
-            flex-wrap: wrap;
-            background: #1e293b;
-            padding: 2rem;
-            border-radius: 1rem;
-            border: 1px solid #334155;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            font-size: 1.1rem;
-        }
-
-        .contact-item i {
-            font-size: 1.6rem;
-            color: #3b82f6;
-            width: 2rem;
-        }
-
-        .contact-item a {
-            text-decoration: none;
-            color: #cbd5e1;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-
-        .contact-item a:hover {
-            color: #60a5fa;
-        }
-
-        /* Resume card */
-        .resume-card {
-            background: #1e293b;
-            border-radius: 1rem;
-            padding: 2rem;
-            border: 1px solid #334155;
-        }
-
-        .resume-section {
-            margin-bottom: 2rem;
-        }
-
-        .resume-section h3 {
-            font-size: 1.3rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-            border-left: 4px solid #3b82f6;
-            padding-left: 1rem;
-            color: #f1f5f9;
-        }
-
-        .education-item, .exp-item {
-            margin-bottom: 1.2rem;
-        }
-
-        .exp-title {
-            font-weight: 700;
-            font-size: 1rem;
-            color: #e2e8f0;
-        }
-
-        .exp-date {
-            font-size: 0.8rem;
-            color: #94a3b8;
-        }
-
-        /* Footer override */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            background: #1e293b;
-            border-top: 1px solid #334155;
-            color: #94a3b8;
-            font-size: 0.85rem;
-        }
-
-        /* Role-specific highlight cards */
-        .role-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 1.5rem;
-            margin-top: 1.5rem;
-        }
-
-        .role-card {
-            background: #1e293b;
-            border-radius: 1rem;
-            padding: 1.5rem;
-            text-align: center;
-            border: 1px solid #334155;
-            transition: all 0.3s ease;
-        }
-
-        .role-card:hover {
-            border-color: #3b82f6;
-            transform: translateY(-5px);
-        }
-
-        .role-card i {
-            font-size: 2.5rem;
-            color: #3b82f6;
-            margin-bottom: 1rem;
-        }
-
-        .role-card h4 {
-            font-size: 1.2rem;
-            margin-bottom: 0.5rem;
-            color: white;
-        }
-
-        .role-card p {
-            font-size: 0.85rem;
-            color: #94a3b8;
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                padding: 0 1.5rem;
-            }
-            header h1 {
-                font-size: 2.3rem;
-            }
-            .section-title {
-                font-size: 1.7rem;
-            }
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* Leetcode stats styling */
-        .leetcode-stats {
-            background: #1e293b;
-            border-radius: 1rem;
-            padding: 1.5rem;
-            border: 1px solid #334155;
-            margin-top: 1rem;
-        }
-        .leetcode-header {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 1rem;
-        }
-        .leetcode-header i {
-            font-size: 2rem;
-            color: #f59e0b;
-        }
-        .problem-stats {
-            display: flex;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-            margin-top: 1rem;
-        }
-        .stat-badge {
-            background: #0f172a;
-            padding: 0.5rem 1rem;
-            border-radius: 40px;
-            font-weight: 600;
-        }
-        .stat-badge.easy { color: #22c55e; }
-        .stat-badge.medium { color: #f59e0b; }
-        .stat-badge.hard { color: #ef4444; }
-    </style>
 </head>
 <body>
 
 <header>
-    <div class="container" style="position: relative; z-index: 2;">
+    <div class="container header-inner">
         <h1>Chaithanya Krishna Kediri</h1>
         <p>Software Engineer | Fullstack Developer | DevOps Enthusiast | AI Engineer</p>
         <div class="role-badges">
@@ -512,14 +23,13 @@
             <span class="role-badge"><i class="fas fa-brain"></i> AI/ML Engineer</span>
         </div>
         <div class="btn-group">
-            <a href="#" class="btn btn-primary" id="contactCta"><i class="fas fa-paper-plane"></i> Get in touch</a>
-            <a href="#" class="btn btn-outline" id="resumeCta"><i class="fas fa-file-alt"></i> View Resume</a>
-            <a href="https://leetcode.com/u/ChaithanyaKrishna1998/" target="_blank" class="btn btn-outline"><i class="fab fa-leetcode"></i> Leetcode Profile</a>
+            <a href="#contact" class="btn btn-primary" id="contactCta"><i class="fas fa-paper-plane"></i> Get in touch</a>
+            <a href="#resume" class="btn btn-outline" id="resumeCta"><i class="fas fa-file-alt"></i> View Resume</a>
+            <a href="https://leetcode.com/u/ChaithanyaKrishna1998/" target="_blank" rel="noopener" class="btn btn-outline"><i class="fas fa-laptop-code"></i> LeetCode Profile</a>
         </div>
     </div>
 </header>
 
-<!-- Navigation (React-style pages) -->
 <div class="nav-pages">
     <div class="container">
         <div class="page-tabs">
@@ -527,7 +37,7 @@
             <button class="tab-btn" data-page="projects"><i class="fas fa-code-branch"></i> Projects</button>
             <button class="tab-btn" data-page="skills"><i class="fas fa-cogs"></i> Skills & Tools</button>
             <button class="tab-btn" data-page="resume"><i class="fas fa-graduation-cap"></i> Resume</button>
-            <button class="tab-btn" data-page="leetcode"><i class="fab fa-leetcode"></i> Leetcode</button>
+            <button class="tab-btn" data-page="leetcode"><i class="fas fa-terminal"></i> LeetCode</button>
             <button class="tab-btn" data-page="contact"><i class="fas fa-envelope"></i> Contact</button>
         </div>
     </div>
@@ -540,19 +50,18 @@
             <div class="container">
                 <h2 class="section-title"><i class="fas fa-user-circle"></i> About Me</h2>
                 <div class="about-text">
-                    <p style="margin-bottom: 1rem;">Hi, I'm <strong>Chaithanya Krishna Kediri</strong> — a Master's student at <strong>Pennsylvania State University</strong>, passionate about <strong>Software Development, Fullstack Architecture, DevOps, and AI Engineering</strong>. I thrive at the intersection of robust system design and intelligent algorithms.</p>
-                    <p>🎯 I specialize in building scalable backend systems, designing CI/CD pipelines, containerized deployments, and end-to-end ML solutions. My goal is to engineer high-impact systems that are reliable, performant, and maintainable.</p>
-                    <p>💡 Currently exploring: Kubernetes orchestration, LLM fine-tuning, System Design patterns, and cloud-native architectures. Open to Fullstack, DevOps, Systems, and AI Engineer roles.</p>
-                    <div style="margin-top: 1.5rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
-                        <span style="background:#0f172a; padding:0.3rem 1rem; border-radius:30px; border:1px solid #334155;">🚀 Fullstack Developer</span>
-                        <span style="background:#0f172a; padding:0.3rem 1rem; border-radius:30px; border:1px solid #334155;">⚙️ DevOps Enthusiast</span>
-                        <span style="background:#0f172a; padding:0.3rem 1rem; border-radius:30px; border:1px solid #334155;">🏗️ Systems Architecture</span>
-                        <span style="background:#0f172a; padding:0.3rem 1rem; border-radius:30px; border:1px solid #334155;">🤖 AI/ML Engineer</span>
+                    <p style="margin-bottom: 1rem;">Hi, I'm <strong>Chaithanya Krishna Kediri</strong> — a Master's graduate from <strong>Pennsylvania State University</strong>, passionate about <strong>Software Development, Fullstack Architecture, DevOps, and AI Engineering</strong>. I thrive at the intersection of robust system design and intelligent algorithms.</p>
+                    <p style="margin-bottom: 1rem;">I specialize in building scalable backend systems, designing CI/CD pipelines, containerized deployments, and end-to-end ML solutions. My goal is to engineer high-impact systems that are reliable, performant, and maintainable.</p>
+                    <p>Currently exploring: Kubernetes orchestration, LLM fine-tuning, System Design patterns, and cloud-native architectures. Open to Fullstack, DevOps, Systems, and AI Engineer roles.</p>
+                    <div class="about-pills">
+                        <span>Fullstack Developer</span>
+                        <span>DevOps Enthusiast</span>
+                        <span>Systems Architecture</span>
+                        <span>AI/ML Engineer</span>
                     </div>
                 </div>
 
-                <!-- Role highlights -->
-                <div class="role-grid" style="margin-top: 2rem;">
+                <div class="role-grid">
                     <div class="role-card">
                         <i class="fas fa-layer-group"></i>
                         <h4>Fullstack Developer</h4>
@@ -585,6 +94,15 @@
                 <h2 class="section-title"><i class="fas fa-laptop-code"></i> Featured Projects</h2>
                 <div class="projects-grid">
                     <div class="project-card">
+                        <div class="project-icon"><i class="fas fa-store"></i></div>
+                        <h3>Petstore Full-Stack App</h3>
+                        <p>Full-stack e-commerce platform using Go, React, gRPC, MySQL, and Docker Compose for catalog, cart, order, and transactional inventory workflows.</p>
+                        <span class="tech-tag">Go</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">gRPC</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+                    <div class="project-card">
                         <div class="project-icon"><i class="fas fa-plane-departure"></i></div>
                         <h3>Flight Delay Prediction</h3>
                         <p>ML models (XGBoost, Random Forest) using NOAA data. Achieved 92% accuracy. Deployed as REST API with FastAPI + Docker.</p>
@@ -596,7 +114,7 @@
                     <div class="project-card">
                         <div class="project-icon"><i class="fas fa-robot"></i></div>
                         <h3>Medical Chatbot (RAG)</h3>
-                        <p>NLP-powered chatbot using PubMed abstracts, FAISS vector DB, and LLM for medical Q&A. Deployed with Kubernetes.</p>
+                        <p>NLP-powered chatbot using PubMed abstracts, FAISS vector DB, and LLM for medical Q&amp;A. Deployed with Kubernetes.</p>
                         <span class="tech-tag">LLM</span>
                         <span class="tech-tag">FAISS</span>
                         <span class="tech-tag">K8s</span>
@@ -614,7 +132,7 @@
                     <div class="project-card">
                         <div class="project-icon"><i class="fas fa-chart-line"></i></div>
                         <h3>Real-time Anomaly Detection</h3>
-                        <p>Streaming pipeline with Kafka + scikit-learn. Isolation Forest model for fraud detection with <50ms latency.</p>
+                        <p>Streaming pipeline with Kafka + scikit-learn. Isolation Forest model for fraud detection with &lt;50ms latency.</p>
                         <span class="tech-tag">Kafka</span>
                         <span class="tech-tag">Python</span>
                         <span class="tech-tag">Streamlit</span>
@@ -629,15 +147,6 @@
                         <span class="tech-tag">AWS</span>
                         <span class="tech-tag">Terraform</span>
                     </div>
-                    <div class="project-card">
-                        <div class="project-icon"><i class="fas fa-database"></i></div>
-                        <h3>Scalable URL Shortener</h3>
-                        <p>System design project: high-throughput URL shortener with Redis caching, PostgreSQL, and load balancer simulation.</p>
-                        <span class="tech-tag">System Design</span>
-                        <span class="tech-tag">Redis</span>
-                        <span class="tech-tag">NGINX</span>
-                        <span class="tech-tag">FastAPI</span>
-                    </div>
                 </div>
             </div>
         </section>
@@ -647,14 +156,14 @@
     <div id="skills-page" class="page">
         <section>
             <div class="container">
-                <h2 class="section-title"><i class="fas fa-microchip"></i> Tech Stack & Skills</h2>
+                <h2 class="section-title"><i class="fas fa-microchip"></i> Tech Stack &amp; Skills</h2>
                 <div class="skills-pills">
                     <div class="skill-pill"><i class="fab fa-python"></i> Python</div>
-                    <div class="skill-pill"><i class="fab fa-js"></i> JavaScript/TypeScript</div>
+                    <div class="skill-pill"><i class="fab fa-js"></i> JavaScript / TypeScript</div>
                     <div class="skill-pill"><i class="fab fa-react"></i> React.js</div>
-                    <div class="skill-pill"><i class="fab fa-django"></i> Django</div>
-                    <div class="skill-pill"><i class="fas fa-code-branch"></i> FastAPI/Flask</div>
-                    <div class="skill-pill"><i class="fas fa-database"></i> PostgreSQL / MongoDB</div>
+                    <div class="skill-pill"><i class="fab fa-python"></i> Django</div>
+                    <div class="skill-pill"><i class="fas fa-code-branch"></i> FastAPI / Flask</div>
+                    <div class="skill-pill"><i class="fas fa-database"></i> PostgreSQL / MySQL</div>
                     <div class="skill-pill"><i class="fab fa-docker"></i> Docker</div>
                     <div class="skill-pill"><i class="fas fa-cubes"></i> Kubernetes</div>
                     <div class="skill-pill"><i class="fab fa-aws"></i> AWS (EC2, ECR, S3)</div>
@@ -663,15 +172,15 @@
                     <div class="skill-pill"><i class="fas fa-git-alt"></i> Git / Terraform</div>
                     <div class="skill-pill"><i class="fas fa-stream"></i> Kafka / Redis</div>
                 </div>
-                <div style="margin-top: 2rem; background: #1e293b; border-radius: 1rem; padding: 1.5rem; border:1px solid #334155;">
-                    <h3 style="font-weight:700; margin-bottom:0.8rem; color:white;">⚡ Role-Specific Competencies</h3>
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap:1rem;">
-                        <div><i class="fas fa-check-circle" style="color:#3b82f6;"></i> Fullstack Development</div>
-                        <div><i class="fas fa-check-circle" style="color:#3b82f6;"></i> Kubernetes Orchestration</div>
-                        <div><i class="fas fa-check-circle" style="color:#3b82f6;"></i> System Architecture</div>
-                        <div><i class="fas fa-check-circle" style="color:#3b82f6;"></i> MLOps Pipelines</div>
-                        <div><i class="fas fa-check-circle" style="color:#3b82f6;"></i> RESTful API Design</div>
-                        <div><i class="fas fa-check-circle" style="color:#3b82f6;"></i> Infrastructure as Code</div>
+                <div class="competencies-box">
+                    <h3>Role-Specific Competencies</h3>
+                    <div class="competencies-grid">
+                        <div><i class="fas fa-check-circle"></i> Fullstack Development</div>
+                        <div><i class="fas fa-check-circle"></i> Kubernetes Orchestration</div>
+                        <div><i class="fas fa-check-circle"></i> System Architecture</div>
+                        <div><i class="fas fa-check-circle"></i> MLOps Pipelines</div>
+                        <div><i class="fas fa-check-circle"></i> RESTful API Design</div>
+                        <div><i class="fas fa-check-circle"></i> Infrastructure as Code</div>
                     </div>
                 </div>
             </div>
@@ -682,74 +191,55 @@
     <div id="resume-page" class="page">
         <section>
             <div class="container">
-                <h2 class="section-title"><i class="fas fa-file-certificate"></i> Resume</h2>
+                <h2 class="section-title"><i class="fas fa-file-alt"></i> Resume</h2>
                 <div class="resume-card">
                     <div class="resume-section">
                         <h3><i class="fas fa-graduation-cap"></i> Education</h3>
                         <div class="education-item">
                             <div class="exp-title">Master of Science in Computer Science</div>
-                            <div class="exp-date">Pennsylvania State University | 2024 – 2026 | GPA: 3.9/4.0</div>
-                            <p>Focus: Distributed Systems, Cloud Computing, Machine Learning, Advanced Algorithms</p>
-                        </div>
-                        <div class="education-item">
-                            <div class="exp-title">Bachelor of Engineering in Computer Science</div>
-                            <div class="exp-date">2019 – 2023 | First Class Honors</div>
-                            <p>Specialization in AI & Data Science. Thesis on scalable NLP pipelines.</p>
+                            <div class="exp-date">The Pennsylvania State University | 2024 – 2025</div>
+                            <p>Focus: Distributed Systems, Operating Systems, Backend Development</p>
                         </div>
                     </div>
                     <div class="resume-section">
                         <h3><i class="fas fa-briefcase"></i> Experience</h3>
                         <div class="exp-item">
-                            <div class="exp-title">Fullstack Developer Intern</div>
-                            <div class="exp-date">Summer 2025</div>
-                            <p>Built scalable dashboard with React + Django REST. Implemented JWT auth and optimized API queries reducing latency by 40%.</p>
+                            <div class="exp-title">Quality Assurance Engineer (Contract) — Deloitte</div>
+                            <div class="exp-date">Oct 2026 – Present | Albany, NY</div>
+                            <p>Supporting the State of New York's MECM project and developing Python and PostgreSQL features for the Automation Testing Platform (ATP).</p>
                         </div>
                         <div class="exp-item">
-                            <div class="exp-title">DevOps/Backend Engineer (Research Assistant)</div>
-                            <div class="exp-date">2023 – 2024</div>
-                            <p>Designed CI/CD pipelines using GitHub Actions, containerized apps with Docker, managed Kubernetes clusters for ML workloads.</p>
+                            <div class="exp-title">Software Engineer — SAP Labs</div>
+                            <div class="exp-date">4+ Years | Climate 21 &amp; SuccessFactors</div>
+                            <p>Built cloud-native microservices with Java (Spring Boot), Node.js, Django, and Kubernetes. Led SAP HANA delta data replication initiatives and automated CI/CD workflows with Jenkins, Argo CD, and Rancher.</p>
                         </div>
-                        <div class="exp-item">
-                            <div class="exp-title">AI/ML Engineer Intern</div>
-                            <div class="exp-date">2022 – 2023</div>
-                            <p>Developed flight delay prediction model with 92% accuracy, deployed as microservice on AWS ECS.</p>
-                        </div>
-                    </div>
-                    <div class="resume-section">
-                        <h3><i class="fas fa-trophy"></i> Achievements & Certifications</h3>
-                        <p>🏅 AWS Certified Solutions Architect (Associate) | 🏅 CKAD (Certified Kubernetes Application Developer) | 🏅 Deep Learning Specialization | 🏅 Kaggle Expert</p>
                     </div>
                     <div style="margin-top: 1.5rem;">
-                        <a href="#" id="downloadResumeBtn" style="background:#3b82f6; color:white; padding:0.6rem 1.3rem; border-radius: 40px; text-decoration: none; display: inline-flex; align-items: center; gap: 0.6rem;"><i class="fas fa-download"></i> Download Full Resume (PDF)</a>
+                        <a href="resume.pdf" id="downloadResumeBtn" class="btn btn-primary"><i class="fas fa-download"></i> Download Full Resume (PDF)</a>
                     </div>
                 </div>
             </div>
         </section>
     </div>
 
-    <!-- LEETCODE PAGE (Problem Solving Focus) -->
+    <!-- LEETCODE PAGE -->
     <div id="leetcode-page" class="page">
-    <section>
-        <div class="container">
-            <h2 class="section-title"><i class="fab fa-leetcode"></i> Leetcode Profile</h2>
-            
-            <!-- Embed Leetcode Profile Stats Card -->
-            <div class="leetcode-stats" style="margin-bottom: 2rem;">
-                <div class="leetcode-header">
-                    <i class="fab fa-leetcode"></i>
-                    <h3 style="color:white;">Chaithanya Krishna Kediri</h3>
-                </div>
-                <p style="margin-bottom: 1rem;">LeetCode profile with problem solving statistics, contest ratings, and achievements.</p>
-                <div style="margin-top: 1.5rem; text-align: center;">
-                    <a href="https://leetcode.com/u/ChaithanyaKrishna1998/" target="_blank" class="btn btn-primary" style="background:#f59e0b; border-color:#f59e0b; display: inline-flex; align-items: center; gap: 0.5rem;">
-                        <i class="fab fa-leetcode"></i> Open Full LeetCode Profile
+        <section>
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-terminal"></i> LeetCode Profile</h2>
+                <div class="leetcode-stats">
+                    <div class="leetcode-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Chaithanya Krishna Kediri</h3>
+                    </div>
+                    <p style="margin-bottom: 1.5rem;">LeetCode profile with problem solving statistics, contest ratings, and achievements.</p>
+                    <a href="https://leetcode.com/u/ChaithanyaKrishna1998/" target="_blank" rel="noopener" class="btn btn-primary btn-leetcode">
+                        <i class="fas fa-external-link-alt"></i> Open Full LeetCode Profile
                     </a>
                 </div>
             </div>
-            </div>
-            </section>
-            </div>
-
+        </section>
+    </div>
 
     <!-- CONTACT PAGE -->
     <div id="contact-page" class="page">
@@ -759,35 +249,35 @@
                 <div class="contact-links">
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
-                        <a href="mailto:chaitanyachandu88@gmail.com">chaitanyachandu88@gmail.com/a>
+                        <a href="mailto:chaitanyachandu88@gmail.com">chaitanyachandu88@gmail.com</a>
                     </div>
                     <div class="contact-item">
                         <i class="fab fa-linkedin"></i>
-                        <a href="#" target="_blank">linkedin.com/in/chaithanya-krishna</a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">linkedin.com/in/your-profile</a>
                     </div>
                     <div class="contact-item">
                         <i class="fab fa-github"></i>
-                        <a href="#" target="_blank">github.com/chaithanya-dev</a>
+                        <a href="https://github.com/chaitanya456" target="_blank" rel="noopener">github.com/chaitanya456</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-leetcode"></i>
-                        <a href="https://leetcode.com/u/ChaithanyaKrishna1998/" target="_blank">leetcode.com/u/ChaithanyaKrishna1998</a>
+                        <i class="fas fa-code"></i>
+                        <a href="https://leetcode.com/u/ChaithanyaKrishna1998/" target="_blank" rel="noopener">leetcode.com/u/ChaithanyaKrishna1998</a>
                     </div>
                 </div>
-                <div style="margin-top: 2rem; background:#1e293b; border-radius: 1rem; padding: 1.5rem; text-align: center;">
-                    <i class="fas fa-comment-dots" style="font-size: 1.8rem; color:#3b82f6;"></i>
-                    <p style="margin-top: 0.5rem;">Open to Fullstack, DevOps, Systems, and AI Engineer roles — let's build something amazing together!</p>
+                <div class="contact-note">
+                    <i class="fas fa-comment-dots"></i>
+                    <p>Open to Fullstack, DevOps, Systems, and AI Engineer roles — let's build something amazing together!</p>
                 </div>
             </div>
         </section>
     </div>
 </main>
 
+<footer>
+    <p>&copy; 2026 Chaithanya Krishna Kediri</p>
+</footer>
 
 <script>
-
- 
-    // SPA routing
     const pages = {
         about: document.getElementById('about-page'),
         projects: document.getElementById('projects-page'),
@@ -807,12 +297,7 @@
             pages[pageId].classList.add('active-page');
         }
         tabBtns.forEach(btn => {
-            const btnPage = btn.getAttribute('data-page');
-            if (btnPage === pageId) {
-                btn.classList.add('active');
-            } else {
-                btn.classList.remove('active');
-            }
+            btn.classList.toggle('active', btn.getAttribute('data-page') === pageId);
         });
         window.scrollTo({ top: document.querySelector('.nav-pages').offsetTop - 20, behavior: 'smooth' });
     }
@@ -829,40 +314,22 @@
 
     function handleHash() {
         const hash = window.location.hash.substring(1);
-        if (hash && pages[hash]) {
-            switchPage(hash);
-        } else {
-            switchPage('about');
-        }
+        switchPage(hash && pages[hash] ? hash : 'about');
     }
 
     window.addEventListener('hashchange', handleHash);
     handleHash();
 
-    // CTA buttons
     document.getElementById('contactCta')?.addEventListener('click', (e) => {
         e.preventDefault();
         switchPage('contact');
         window.location.hash = 'contact';
     });
+
     document.getElementById('resumeCta')?.addEventListener('click', (e) => {
         e.preventDefault();
         switchPage('resume');
         window.location.hash = 'resume';
-    });
-    document.getElementById('downloadResumeBtn')?.addEventListener('click', (e) => {
-        e.preventDefault();
-        alert('📄 Resume PDF download will be available soon. Please check back or contact me directly!');
-    });
-    document.getElementById('leetcodeProfileLink')?.addEventListener('click', (e) => {
-        
-    });
-    const fakeLinks = document.querySelectorAll('.contact-item a[href="#"]');
-    fakeLinks.forEach(link => {
-        link.addEventListener('click', (e) => {
-            e.preventDefault();
-            alert('🔗 Connect with Chaithanya: update with your actual profile link.');
-        });
     });
 </script>
 </body>
