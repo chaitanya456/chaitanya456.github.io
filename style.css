@@ -355,8 +355,8 @@ p {
 .skills-category-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    margin-top: 1rem;
+    gap: 2.2rem;
+    margin-top: 1.5rem;
 }
 
 .skill-category-card {
