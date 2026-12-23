@@ -471,6 +471,18 @@ p {
     border-radius: 1rem;
     padding: 2rem;
     border: 1px solid #334155;
+    text-align: center;
+}
+.leetcode-card-img {
+    display: block;
+    margin: 0 auto 1.5rem;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+}
+.leetcode-btn-wrap {
+    display: flex;
+    justify-content: center;
 }
 
 .leetcode-header {
