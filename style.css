@@ -233,6 +233,7 @@ section {
 .about-text {
     font-size: 1.1rem;
     max-width: 900px;
+    text-align: center;
     background: #1e293b;
     padding: 2rem;
     border-radius: 1rem;
@@ -241,6 +242,7 @@ section {
 
 .about-pills {
     margin-top: 1.5rem;
+    justify-content: center;
     display: flex;
     gap: 0.8rem;
     flex-wrap: wrap;
@@ -252,6 +254,9 @@ section {
     border-radius: 30px;
     border: 1px solid #334155;
     font-size: 0.9rem;
+}
+#about-page section .container {
+    text-align: center;
 }
 
 .role-grid {
