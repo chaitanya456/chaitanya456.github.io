@@ -389,7 +389,8 @@ p {
 .skill-category-card .skills-pills {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.7rem;
+    column-gap: 0.75rem; /* horizontal space between pills */
+    row-gap: 0.75rem;    /* vertical space when they wrap to a new line */
     margin: 0;
 }
 
@@ -401,6 +402,7 @@ p {
     padding: 0.4rem 1rem;
     font-size: 0.85rem;
     color: #e2e8f0;
+    margin: 0.2rem;
 }
 
 .competencies-box {
