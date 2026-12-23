@@ -387,14 +387,20 @@ p {
 }
 
 .skill-category-card .skills-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
     margin: 0;
-    gap: 0.6rem;
 }
 
 .skill-category-card .skill-pill {
+    display: inline-block;
     background: #0f172a;
-    padding: 0.35rem 0.9rem;
+    border: 1px solid #334155;
+    border-radius: 50px;
+    padding: 0.4rem 1rem;
     font-size: 0.85rem;
+    color: #e2e8f0;
 }
 
 .competencies-box {
