@@ -265,7 +265,9 @@ section {
     gap: 1.5rem;
     margin-top: 2rem;
 }
-
+p {
+    text-align: center;
+}
 .role-card {
     background: #1e293b;
     border-radius: 1rem;
