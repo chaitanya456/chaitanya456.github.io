@@ -233,6 +233,7 @@ section {
 .about-text {
     font-size: 1.1rem;
     max-width: 900px;
+    margin: 0 auto;
     text-align: center;
     background: #1e293b;
     padding: 2rem;
