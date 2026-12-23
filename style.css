@@ -352,33 +352,49 @@ p {
     border: 1px solid #334155;
 }
 
-.skills-pills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.8rem;
-    margin: 1.5rem 0 0.5rem;
+..skills-category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
 }
 
-.skill-pill {
+.skill-category-card {
     background: #1e293b;
     border: 1px solid #334155;
-    padding: 0.5rem 1.3rem;
-    border-radius: 50px;
-    font-weight: 500;
-    font-size: 0.9rem;
-    transition: all 0.2s;
-    color: #e2e8f0;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: all 0.25s ease;
 }
 
-.skill-pill i {
-    margin-right: 8px;
+.skill-category-card:hover {
+    border-color: #3b82f6;
+    transform: translateY(-4px);
+}
+
+.skill-category-card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #f1f5f9;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.skill-category-card h3 i {
     color: #3b82f6;
 }
 
-.skill-pill:hover {
-    border-color: #3b82f6;
-    background: #2d3a5e;
-    transform: scale(1.02);
+.skill-category-card .skills-pills {
+    margin: 0;
+    gap: 0.6rem;
+}
+
+.skill-category-card .skill-pill {
+    background: #0f172a;
+    padding: 0.35rem 0.9rem;
+    font-size: 0.85rem;
 }
 
 .competencies-box {
