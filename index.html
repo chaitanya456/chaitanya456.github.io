@@ -241,12 +241,12 @@
             </div>
 
             <!-- Division 2: Download Prompt -->
-            <div class="resume-download">
-                <p>Prefer a local copy? Download my full resume as a PDF.</p>
-                <a href="Chaithanya_Krishna_Kediri.pdf" download id="downloadResumeBtn" class="btn btn-primary">
-                    <i class="fas fa-download"></i> Download Full Resume (PDF)
-                </a>
-            </div>
+          <div class="resume-download">
+    <p>Prefer a local copy? Download my full resume as a PDF.</p>
+    <a href="Chaithanya_Krishna_Kediri.pdf" download="Chaithanya_Krishna_Kediri.pdf" id="downloadResumeBtn" class="btn btn-primary">
+        <i class="fas fa-download"></i> Download Full Resume (PDF)
+    </a>
+</div>
         </div>
     </section>
 </div>
@@ -363,6 +363,25 @@
         switchPage('resume');
         window.location.hash = 'resume';
     });
+    document.getElementById('downloadResumeBtn')?.addEventListener('click', async (e) => {
+    e.preventDefault();
+    try {
+        const response = await fetch('Chaithanya_Krishna_Kediri.pdf');
+        if (!response.ok) throw new Error('File not found');
+        const blob = await response.blob();
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Chaithanya_Krishna_Kediri.pdf';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        window.URL.revokeObjectURL(url);
+    } catch (err) {
+        // Fallback: open in a new tab if fetch fails (e.g. local file:// testing)
+        window.open('Chaithanya_Krishna_Kediri.pdf', '_blank', 'noopener');
+    }
+});
 </script>
 </body>
 </html>
