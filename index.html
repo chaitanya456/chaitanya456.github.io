@@ -229,7 +229,7 @@
     </section>
 </div>
 
-    <!-- RESUME PAGE -->
+   <!-- RESUME PAGE -->
 <div id="resume-page" class="page">
     <section>
         <div class="container">
@@ -237,21 +237,16 @@
 
             <!-- Division 1: Resume Preview -->
             <div class="resume-preview">
-    <iframe src="https://docs.google.com/gview?url=https://chaitanya456.github.io/Chaithanya_Krishna_Kediri.pdf&embedded=true" width="100%" height="750px"></iframe>
+                <iframe src="https://docs.google.com/gview?url=https://chaitanya456.github.io/Chaithanya_Krishna_Kediri.pdf&embedded=true" width="100%" height="750px"></iframe>
             </div>
 
             <!-- Division 2: Download Prompt -->
-        <div class="resume-download">
-    <p>Prefer a local copy? Download or open my full resume as a PDF.</p>
-    <div class="btn-group">
-        <a href="https://chaitanya456.github.io/Chaithanya_Krishna_Kediri.pdf" download="Chaithanya_Krishna_Kediri.pdf" id="downloadResumeBtn" class="btn btn-primary">
-            <i class="fas fa-download"></i> Download PDF
-        </a>
-        <a href="https://chaitanya456.github.io/Chaithanya_Krishna_Kediri.pdf" target="_blank" rel="noopener" class="btn btn-outline">
-            <i class="fas fa-external-link-alt"></i> Open in New Tab
-        </a>
-    </div>
-</div>
+            <div class="resume-download">
+                <p>Prefer a local copy? Download my full resume as a PDF.</p>
+                <a href="Chaithanya_Krishna_Kediri.pdf" download id="downloadResumeBtn" class="btn btn-primary">
+                    <i class="fas fa-download"></i> Download Full Resume (PDF)
+                </a>
+            </div>
         </div>
     </section>
 </div>
@@ -368,25 +363,7 @@
         switchPage('resume');
         window.location.hash = 'resume';
     });
-    document.getElementById('downloadResumeBtn')?.addEventListener('click', async (e) => {
-    e.preventDefault();
-    try {
-        const response = await fetch('Chaithanya_Krishna_Kediri.pdf');
-        if (!response.ok) throw new Error('File not found');
-        const blob = await response.blob();
-        const url = window.URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'Chaithanya_Krishna_Kediri.pdf';
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        window.URL.revokeObjectURL(url);
-    } catch (err) {
-        // Fallback: open in a new tab if fetch fails (e.g. local file:// testing)
-        window.open('Chaithanya_Krishna_Kediri.pdf', '_blank', 'noopener');
-    }
-});
+   
 </script>
 </body>
 </html>
